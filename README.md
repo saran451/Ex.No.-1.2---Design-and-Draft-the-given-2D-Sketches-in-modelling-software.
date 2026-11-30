@@ -1,5 +1,5 @@
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
-
+Date:5/10/2026
 ## AIM
  To sketch the given drawing with dimensions using fusion 360 tool.
  
@@ -10,33 +10,39 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
- ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ Step1:
+ 1) Open Autodesk fusion
+ 2) Click on new design and select create sketch
+ 3) Select xy plane
+ 4) draw vetical line through origin
+ 5) as same as draw horizontal line through origin
+ 6) Draw a inner ccircle of radius 15mm
+ 7) And middle concentric circle of radius 21mm and another concentric circle of radiusn32mm
+ 8) draw outer circle of radius 40mm
 
- ## OUTPUT
+
+<img width="755" height="582" alt="Screenshot 2026-11-30 160201" src="https://github.com/user-attachments/assets/6a2688fd-1819-46c8-84bd-3929d3899d1d" />
+
+Step2:
+
+1) Create six equally spaced slots using radial lines and the circular pattern tool
+2) Draw the outer circular bosses and holes at the specified positions using circles and arc
+3) Connect the circles using tangent lines
+4) use the trim tool
+5) And remove unwanted lines and arc
+6) apply mirror tool
+7) to create symmetrical top-bottom and left-right profiles
+8) check all dimensions and constraints
+9) the click finish sketch
+
+
  
+ ## OUTPUT
+ <img width="1040" height="567" alt="Screenshot 2026-11-30 160141" src="https://github.com/user-attachments/assets/a769e554-2b86-42c6-9a0b-9d5957b0dcc2" />
+ <img width="1020" height="720" alt="Screenshot 2026-11-30 161213" src="https://github.com/user-attachments/assets/a203d881-32ce-433c-a5b3-43da38c1ab26" />
+
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
